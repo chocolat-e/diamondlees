@@ -1,0 +1,9 @@
+_site/
+node_modules/
+.vscode/
+Thumbs.db
+# phòng khi lỡ chép sổ hoặc khoá kết nối vào đây
+so-lieu*.json
+so-dong-tien-*.json
+ket-noi.json
+*.xlsx
